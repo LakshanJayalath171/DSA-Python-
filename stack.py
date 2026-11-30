@@ -1,0 +1,12 @@
+class Stack:
+    def __init__(self):
+        self.items = []
+
+    def add(self,item):
+        self.items.append(item)
+
+    def remove(self):
+        self.items.pop()
+
+    def display(self):
+        print(self.items)
