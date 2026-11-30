@@ -1,21 +1,21 @@
-from stack import Stack
+from queue import Queue
 
-my_stack = Stack()
+my_queue = Queue()
 
+# add data for the
+my_queue.add(12)
+my_queue.add(13)
+my_queue.add(15)
+my_queue.add(16)
 
-# add values for the stack
-my_stack.add(12)
-my_stack.add(23)
-my_stack.add(34)
-my_stack.add(45)
+# printing queue
+my_queue.display()
 
-# print stack
-my_stack.display()
+# remove data from queue
+my_queue.remove()
 
-# removing values from stack
-my_stack.remove()
+# printing data
+my_queue.display()
 
-# printing stack
-my_stack.display()
 
 
